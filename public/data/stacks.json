@@ -1,0 +1,90 @@
+{
+	"label": {
+		"pt": "Stacks",
+		"en": "Stacks"
+	},
+	"groups": [
+		{
+			"title": {
+				"pt": "Linguagens",
+				"en": "Languages"
+			},
+			"items": [
+				"PHP",
+				"JavaScript",
+				"HTML",
+				"CSS",
+				"SQL"
+			]
+		},
+		{
+			"title": {
+				"pt": "Frontend",
+				"en": "Frontend"
+			},
+			"items": [
+				"Vue 3",
+				"Vue 2",
+				"Sass",
+				"Vite",
+				"Electron"
+			]
+		},
+		{
+			"title": {
+				"pt": "Backend e CMS",
+				"en": "Backend and CMS"
+			},
+			"items": [
+				"WordPress",
+				"Laravel",
+				"Composer",
+				"REST APIs",
+				"MCP"
+			]
+		},
+		{
+			"title": {
+				"pt": "Dados e cache",
+				"en": "Data and caching"
+			},
+			"items": [
+				"MySQL",
+				"PostgreSQL",
+				"Redis",
+				"Object Cache Pro",
+				"Amazon CloudFront"
+			]
+		},
+		{
+			"title": {
+				"pt": "DevOps e observabilidade",
+				"en": "DevOps and observability"
+			},
+			"items": [
+				"AWS",
+				"Docker",
+				"GitHub Actions",
+				"CI/CD",
+				"Datadog",
+				"Git"
+			]
+		},
+		{
+			"title": {
+				"pt": "IA aplicada",
+				"en": "Applied AI"
+			},
+			"items": [
+				"Claude Code",
+				"GitHub Copilot",
+				"OpenAI API (GPT)",
+				"Gemini API",
+				"Agentes de IA",
+				"Skills",
+				"Code review com IA",
+				"Prompt Engineering"
+			]
+		}
+	]
+}

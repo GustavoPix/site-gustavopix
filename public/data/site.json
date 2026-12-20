@@ -1,0 +1,320 @@
+{
+	"meta": {
+		"title": "Gustavo Carvalho",
+		"description": {
+			"pt": "Portfólio de Gustavo Carvalho, especialista em desenvolvimento full stack: performance, observabilidade, arquitetura e IA aplicada ao desenvolvimento.",
+			"en": "Portfolio of Gustavo Carvalho, full stack development specialist: performance, observability, architecture and AI applied to software development."
+		}
+	},
+	"nav": {
+		"brand": "Gustavo Carvalho",
+		"label": {
+			"pt": "Navegação principal",
+			"en": "Main navigation"
+		},
+		"items": [
+			{
+				"id": "inicio",
+				"label": {
+					"pt": "Início",
+					"en": "Home"
+				}
+			},
+			{
+				"id": "sobre",
+				"label": {
+					"pt": "Sobre",
+					"en": "About"
+				}
+			},
+			{
+				"id": "stacks",
+				"label": {
+					"pt": "Stacks",
+					"en": "Stacks"
+				}
+			},
+			{
+				"id": "experiencias",
+				"label": {
+					"pt": "Experiências",
+					"en": "Experience"
+				}
+			},
+			{
+				"id": "projetos",
+				"label": {
+					"pt": "Projetos",
+					"en": "Projects"
+				}
+			}
+		],
+		"cta": {
+			"id": "contatos",
+			"label": {
+				"pt": "Contatos",
+				"en": "Contact"
+			}
+		},
+		"menuOpen": {
+			"pt": "Abrir menu",
+			"en": "Open menu"
+		},
+		"menuClose": {
+			"pt": "Fechar menu",
+			"en": "Close menu"
+		},
+		"langToggle": {
+			"pt": "Switch to English",
+			"en": "Mudar para português"
+		},
+		"langShort": {
+			"pt": "EN",
+			"en": "PT"
+		},
+		"themes": {
+			"button": {
+				"pt": "Escolher tema",
+				"en": "Choose theme"
+			},
+			"title": {
+				"pt": "Temas",
+				"en": "Themes"
+			},
+			"items": [
+				{
+					"id": "midnight",
+					"name": "Midnight",
+					"description": {
+						"pt": "Padrão",
+						"en": "Default"
+					}
+				},
+				{
+					"id": "dracula",
+					"name": "Dracula",
+					"description": {
+						"pt": "Roxo",
+						"en": "Purple"
+					}
+				},
+				{
+					"id": "nord",
+					"name": "Nord",
+					"description": {
+						"pt": "Ártico",
+						"en": "Arctic"
+					}
+				},
+				{
+					"id": "forest",
+					"name": "Forest",
+					"description": {
+						"pt": "Floresta",
+						"en": "Woods"
+					}
+				},
+				{
+					"id": "red",
+					"name": "Inferno",
+					"description": {
+						"pt": "Brasa",
+						"en": "Ember"
+					}
+				}
+			]
+		}
+	},
+	"devtools": {
+		"message": {
+			"pt": "Acho que vc não gostaria de olhar aqui, não há nada para você, caso precise de algo, entre em contato diretamente comigo!!!",
+			"en": "I don't think you'd want to look here, there's nothing for you. If you need anything, contact me directly!!!"
+		}
+	},
+	"hero": {
+		"name": "Gustavo\nCarvalho",
+		"role": {
+			"pt": "Especialista em Desenvolvimento Full Stack",
+			"en": "Full Stack Development Specialist"
+		},
+		"tagline": {
+			"pt": "Construo sistemas web de alto tráfego do back ao front, com foco em performance, observabilidade e código fácil de evoluir, e trago IA para o fluxo de desenvolvimento do time.",
+			"en": "I build high-traffic web systems from back end to front end, focused on performance, observability and code that is easy to evolve, and I bring AI into the team's development workflow."
+		},
+		"meta": [
+			{
+				"label": {
+					"pt": "Experiência",
+					"en": "Experience"
+				},
+				"value": {
+					"pt": "8 anos",
+					"en": "8 years"
+				}
+			}
+		],
+		"stackLabel": {
+			"pt": "Stacks",
+			"en": "Stacks"
+		},
+		"stack": [
+			"PHP",
+			"WordPress",
+			"Vue",
+			"Redis",
+			"AWS",
+			"Datadog"
+		]
+	},
+	"sobre": {
+		"label": {
+			"pt": "Sobre",
+			"en": "About"
+		},
+		"lead": {
+			"pt": "Sou especialista em desenvolvimento full stack, com 8 anos de experiência construindo e mantendo sistemas web do back ao front. Gosto de deixar sistemas rápidos, estáveis e fáceis de evoluir, e de ajudar o time a entregar melhor.",
+			"en": "I am a full stack development specialist with 8 years of experience building and maintaining web systems from back end to front end. I like making systems fast, stable and easy to evolve, and helping the team deliver better."
+		},
+		"text": {
+			"pt": "Comecei em 2018 como freelancer, passei pela gerência de TI e, desde 2022, trabalho com portais web de alto tráfego, onde liderei a refatoração e a arquitetura dos projetos. Hoje conduzo tecnicamente o time, mentoro devs e aplico IA ao desenvolvimento.",
+			"en": "I started in 2018 as a freelancer, then worked as an IT manager, and since 2022 I have worked on high-traffic web portals, where I led the refactoring and architecture of the projects. Today I lead the team technically, mentor developers and apply AI to development."
+		},
+		"stats": [
+			{
+				"value": {
+					"pt": "8",
+					"en": "8"
+				},
+				"label": {
+					"pt": "anos de experiência",
+					"en": "years of experience"
+				}
+			},
+			{
+				"value": {
+					"pt": "99,9%",
+					"en": "99.9%"
+				},
+				"label": {
+					"pt": "de uptime",
+					"en": "uptime"
+				}
+			},
+			{
+				"value": {
+					"pt": "~20",
+					"en": "~20"
+				},
+				"label": {
+					"pt": "projetos sob minha liderança técnica",
+					"en": "projects under my technical lead"
+				}
+			},
+			{
+				"value": {
+					"pt": "3",
+					"en": "3"
+				},
+				"label": {
+					"pt": "devs mentorados",
+					"en": "developers mentored"
+				}
+			}
+		]
+	},
+	"contatos": {
+		"label": {
+			"pt": "Contatos",
+			"en": "Contact"
+		},
+		"items": [
+			{
+				"icon": "email",
+				"type": {
+					"pt": "e-mail",
+					"en": "email"
+				},
+				"value": "gustavo1pix@gmail.com",
+				"url": "mailto:gustavo1pix@gmail.com"
+			},
+			{
+				"icon": "linkedin",
+				"type": {
+					"pt": "linkedin",
+					"en": "linkedin"
+				},
+				"value": "gustavopix",
+				"url": "https://www.linkedin.com/in/gustavopix/"
+			},
+			{
+				"icon": "github",
+				"type": {
+					"pt": "github",
+					"en": "github"
+				},
+				"value": "GustavoPix",
+				"url": "https://github.com/GustavoPix"
+			},
+			{
+				"icon": "whatsapp",
+				"type": {
+					"pt": "whatsapp",
+					"en": "whatsapp"
+				},
+				"value": "+55 (19) 99551-7805",
+				"url": "https://wa.me/5519995517805"
+			}
+		]
+	},
+	"footer": {
+		"text": "© {year} Gustavo Carvalho"
+	},
+	"ui": {
+		"loading": {
+			"pt": "Carregando",
+			"en": "Loading"
+		},
+		"newTab": {
+			"pt": "abre em nova aba",
+			"en": "opens in a new tab"
+		},
+		"visit": {
+			"pt": "Visite",
+			"en": "Visit"
+		},
+		"details": {
+			"pt": "Ver projeto",
+			"en": "View project"
+		},
+		"back": {
+			"pt": "Voltar aos projetos",
+			"en": "Back to projects"
+		},
+		"project": {
+			"overview": {
+				"pt": "O que é",
+				"en": "What it is"
+			},
+			"features": {
+				"pt": "O que faz",
+				"en": "What it does"
+			},
+			"build": {
+				"pt": "Como foi feito",
+				"en": "How it was built"
+			},
+			"results": {
+				"pt": "Resultados",
+				"en": "Results"
+			},
+			"role": {
+				"pt": "Meu papel",
+				"en": "My role"
+			},
+			"period": {
+				"pt": "Período",
+				"en": "Period"
+			}
+		}
+	}
+}

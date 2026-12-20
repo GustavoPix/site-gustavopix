@@ -1,0 +1,83 @@
+{
+	"label": {
+		"pt": "Experiências",
+		"en": "Experience"
+	},
+	"items": [
+		{
+			"period": {
+				"pt": "Agosto 2025 - Presente",
+				"en": "August 2025 - Present"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Sênior",
+				"en": "Senior Full Stack Developer"
+			},
+			"company": "BTG Pactual",
+			"description": {
+				"pt": "Elevei o uptime para 99,9% com observabilidade no Datadog, reduzi o tempo de resposta com cache em Redis e levei IA ao desenvolvimento do time.",
+				"en": "Raised uptime to 99.9% with Datadog observability, cut response times with Redis caching and brought AI into the team's development."
+			}
+		},
+		{
+			"period": {
+				"pt": "Dezembro 2023 - Agosto 2025",
+				"en": "December 2023 - August 2025"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Sênior",
+				"en": "Senior Full Stack Developer"
+			},
+			"company": "Empiricus",
+			"description": {
+				"pt": "Liderei a refatoração dos portais, com CI/CD no GitHub Actions e ~20 plugins Composer versionados no lugar de código duplicado. Mentorei 3 devs.",
+				"en": "Led the portals' refactoring, with CI/CD on GitHub Actions and ~20 versioned Composer plugins replacing duplicated code. Mentored 3 developers."
+			}
+		},
+		{
+			"period": {
+				"pt": "Fevereiro 2022 - Dezembro 2023",
+				"en": "February 2022 - December 2023"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Pleno",
+				"en": "Mid-level Full Stack Developer"
+			},
+			"company": "Seu Dinheiro",
+			"description": {
+				"pt": "Desenvolvi o portal com foco em performance e SEO, implantei um pipeline de QA e capacitei o time em versionamento e fluxo colaborativo.",
+				"en": "Built the portal with a focus on performance and SEO, set up a QA pipeline and trained the team on version control and collaborative workflow."
+			}
+		},
+		{
+			"period": {
+				"pt": "Dezembro 2018 - Fevereiro 2022",
+				"en": "December 2018 - February 2022"
+			},
+			"role": {
+				"pt": "Gerente de TI",
+				"en": "IT Manager"
+			},
+			"company": "Ilustraviz",
+			"description": {
+				"pt": "Desenvolvi melhorias no produto e automações, estruturei a infraestrutura de renderização e montei o ambiente remoto do time na AWS.",
+				"en": "Built product improvements and automation, set up the rendering infrastructure and configured the team's remote environment on AWS."
+			}
+		},
+		{
+			"period": {
+				"pt": "Janeiro 2018 - Dezembro 2020",
+				"en": "January 2018 - December 2020"
+			},
+			"role": {
+				"pt": "Desenvolvedor Freelancer",
+				"en": "Freelance Developer"
+			},
+			"company": "Prismacode",
+			"description": {
+				"pt": "Landing pages e integrações de APIs e serviços sob demanda, com HTML, CSS e JavaScript.",
+				"en": "Landing pages and on-demand API and service integrations, with HTML, CSS and JavaScript."
+			}
+		}
+	]
+}
