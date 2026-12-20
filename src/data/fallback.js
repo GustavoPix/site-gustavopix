@@ -30,7 +30,7 @@ export default {
 	},
 	hero: {
 		name: 'Gustavo\nCarvalho',
-		role: { pt: 'Desenvolvedor Full Stack', en: 'Full Stack Developer' },
+		role: { pt: 'Especialista em Desenvolvimento Full Stack', en: 'Full Stack Development Specialist' },
 		tagline: {
 			pt: 'Obrigado por visitar o meu site. Algumas informações não puderam ser carregadas agora, mas você pode entrar em contato comigo pelos canais abaixo.',
 			en: 'Thank you for visiting my website. Some information could not be loaded right now, but you can reach me through the channels below.'

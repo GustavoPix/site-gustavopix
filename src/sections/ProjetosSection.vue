@@ -13,6 +13,13 @@
 					class="projetos__card reveal-card"
 					:style="cardStyle(index)"
 				>
+					<img
+						v-if="item.image"
+						:src="item.image.src"
+						:alt="t(item.image.alt)"
+						loading="lazy"
+						class="projetos__image"
+					/>
 					<h3 class="projetos__title">{{ t(item.title) }}</h3>
 					<p class="projetos__description">{{ t(item.description) }}</p>
 					<ul v-if="item.tags?.length" class="projetos__tags">
@@ -27,8 +34,8 @@
 						</Chip>
 					</ul>
 					<div class="projetos__action">
-						<PillButton :href="item.url" size="sm" :new-tab-label="t(ui.newTab)">
-							{{ t(ui.visit) }}
+						<PillButton :href="projectHref(item.id)" size="sm">
+							{{ t(ui.details) }}
 						</PillButton>
 					</div>
 				</Card>
@@ -40,6 +47,7 @@
 <script setup>
 import { useLang } from '@/composables/useLang.js'
 import { useStackReveal } from '@/composables/useReveal.js'
+import { projectHref } from '@/composables/useRoute.js'
 import SectionLabel from '@/components/ui/SectionLabel.vue'
 import Card from '@/components/ui/Card.vue'
 import Chip from '@/components/ui/Chip.vue'
@@ -74,7 +82,10 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 		grid-template-columns: repeat(4, minmax(0, 1fr));
 	}
 
+	// O card inteiro é clicável: o link do botão cobre o card com um ::after
 	&__card {
+		position: relative;
+		cursor: pointer;
 		gap: calc(var(--space-5) + var(--space-2));
 	}
 
@@ -84,6 +95,16 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 		color: var(--color-text-muted);
 		font-size: var(--fs-lg);
 		line-height: var(--lh-body);
+	}
+
+	&__image {
+		display: block;
+		width: 100%;
+		aspect-ratio: 16 / 10;
+		object-fit: cover;
+		object-position: top left;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-option);
 	}
 
 	&__title {
@@ -107,6 +128,13 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 	&__action {
 		margin-block-start: auto;
 		padding-block-start: var(--space-5);
+
+		:deep(a)::after {
+			content: '';
+			position: absolute;
+			inset: 0;
+			border-radius: var(--radius-card);
+		}
 	}
 }
 </style>
