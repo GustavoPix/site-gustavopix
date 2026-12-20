@@ -138,8 +138,8 @@
 			"en": "Full Stack Development Specialist"
 		},
 		"tagline": {
-			"pt": "Construo sistemas web de alto tráfego do back ao front: levei o uptime a 99,9%, cortei 92% do consumo de memória e trouxe IA para o fluxo de desenvolvimento do time.",
-			"en": "I build high-traffic web systems from back end to front end: I raised uptime to 99.9%, cut memory use by 92% and brought AI into the team's development workflow."
+			"pt": "Construo sistemas web de alto tráfego do back ao front, com foco em performance, observabilidade e código fácil de evoluir, e trago IA para o fluxo de desenvolvimento do time.",
+			"en": "I build high-traffic web systems from back end to front end, focused on performance, observability and code that is easy to evolve, and I bring AI into the team's development workflow."
 		},
 		"meta": [
 			{
@@ -172,12 +172,12 @@
 			"en": "About"
 		},
 		"lead": {
-			"pt": "Sou especialista em desenvolvimento full stack, com 8 anos de experiência. Meu trabalho é deixar sistemas rápidos, estáveis e fáceis de evoluir, e fazer o time entregar melhor.",
-			"en": "I am a full stack development specialist with 8 years of experience. My job is to make systems fast, stable and easy to evolve, and to help the team deliver better."
+			"pt": "Sou especialista em desenvolvimento full stack, com 8 anos de experiência construindo e mantendo sistemas web do back ao front. Gosto de deixar sistemas rápidos, estáveis e fáceis de evoluir, e de ajudar o time a entregar melhor.",
+			"en": "I am a full stack development specialist with 8 years of experience building and maintaining web systems from back end to front end. I like making systems fast, stable and easy to evolve, and helping the team deliver better."
 		},
 		"text": {
-			"pt": "Cuido de performance, observabilidade e arquitetura: reduzi o tempo médio de resposta de 800 ms para 250 ms, transformei código duplicado em ~20 plugins versionados com CI/CD e montei dashboards e alertas que pegam problemas antes do usuário. Conduzo tecnicamente os projetos de um time de 5 pessoas, mentoro 3 devs e estruturei o desenvolvimento com IA: agentes, skills, code review e QA.",
-			"en": "I take care of performance, observability and architecture: I cut average response time from 800 ms to 250 ms, turned duplicated code into ~20 versioned plugins with CI/CD, and built dashboards and alerts that catch problems before users do. I lead the technical side of a 5-person team's projects, mentor 3 developers and structured AI-assisted development: agents, skills, code review and QA."
+			"pt": "Comecei em 2018 como freelancer, criando landing pages e integrações de APIs. Depois fui gerente de TI em uma empresa de 20 pessoas, onde desenvolvi automações, estruturei a infraestrutura de renderização e montei o ambiente do time na AWS. Desde 2022 trabalho com portais web de alto tráfego: entrei como pleno, liderei a refatoração e a arquitetura dos projetos e hoje conduzo tecnicamente o time, com foco em performance, observabilidade e IA aplicada ao desenvolvimento. Também mentoro 3 devs. Sou tecnólogo em Jogos Digitais pela Unicsul e estudei Engenharia de Software na 42 São Paulo.",
+			"en": "I started in 2018 as a freelancer, building landing pages and API integrations. I then became IT manager at a 20-person company, where I built automation, set up the rendering infrastructure and configured the team's environment on AWS. Since 2022 I have worked on high-traffic web portals: I joined as a mid-level developer, led the refactoring and architecture of the projects, and today I lead the team technically, focused on performance, observability and AI applied to development. I also mentor 3 developers. I hold a degree in Digital Games from Unicsul and studied Software Engineering at 42 São Paulo."
 		},
 		"stats": [
 			{
@@ -196,18 +196,18 @@
 					"en": "99.9%"
 				},
 				"label": {
-					"pt": "de uptime nos 5 sites (antes 99,2%)",
-					"en": "uptime across 5 websites (up from 99.2%)"
+					"pt": "de uptime (antes 99,2%)",
+					"en": "uptime (up from 99.2%)"
 				}
 			},
 			{
 				"value": {
-					"pt": "-92%",
-					"en": "-92%"
+					"pt": "3,2x",
+					"en": "3.2x"
 				},
 				"label": {
-					"pt": "de memória por requisição (200 MB → 15 MB)",
-					"en": "memory per request (200 MB → 15 MB)"
+					"pt": "mais rápido no tempo médio de resposta (800 → 250 ms)",
+					"en": "faster average response time (800 → 250 ms)"
 				}
 			},
 			{
@@ -216,8 +216,8 @@
 					"en": "~20"
 				},
 				"label": {
-					"pt": "plugins Composer sob minha liderança técnica",
-					"en": "Composer plugins under my technical lead"
+					"pt": "plugins versionados sob minha liderança técnica",
+					"en": "versioned plugins under my technical lead"
 				}
 			}
 		]
