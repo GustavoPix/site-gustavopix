@@ -13,6 +13,13 @@
 					class="projetos__card reveal-card"
 					:style="cardStyle(index)"
 				>
+					<img
+						v-if="item.image"
+						:src="item.image.src"
+						:alt="t(item.image.alt)"
+						loading="lazy"
+						class="projetos__image"
+					/>
 					<h3 class="projetos__title">{{ t(item.title) }}</h3>
 					<p class="projetos__description">{{ t(item.description) }}</p>
 					<ul v-if="item.tags?.length" class="projetos__tags">
@@ -84,6 +91,16 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 		color: var(--color-text-muted);
 		font-size: var(--fs-lg);
 		line-height: var(--lh-body);
+	}
+
+	&__image {
+		display: block;
+		width: 100%;
+		aspect-ratio: 16 / 10;
+		object-fit: cover;
+		object-position: top left;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-option);
 	}
 
 	&__title {

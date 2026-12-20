@@ -1,31 +1,82 @@
 {
-	"label": { "pt": "Experiências", "en": "Experience" },
+	"label": {
+		"pt": "Experiências",
+		"en": "Experience"
+	},
 	"items": [
 		{
-			"period": { "pt": "[demo] Janeiro 2020 - Presente", "en": "[demo] January 2020 - Present" },
-			"role": { "pt": "[demo] Desenvolvedor Full Stack", "en": "[demo] Full Stack Developer" },
-			"company": "[demo] Empresa A",
+			"period": {
+				"pt": "Agosto 2025 - Presente",
+				"en": "August 2025 - Present"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Sênior",
+				"en": "Senior Full Stack Developer"
+			},
+			"company": "BTG Pactual",
 			"description": {
-				"pt": "[demo] Desenvolvimento de produtos web de ponta a ponta, integrações entre sistemas e automações internas.",
-				"en": "[demo] End to end web product development, system integrations and internal automation."
+				"pt": "Com a migração da Empiricus para o BTG Pactual, sigo nos 5 sites do grupo e ampliei a atuação para observabilidade e performance. Elevei o uptime dos 5 sites de 99,2% para 99,9% com dashboards de aplicação e banco, monitoramento de queries lentas, hit rate do Redis, latência p50/p95/p99 e alertas. Reduzi o tempo de resposta com otimização de queries, carga sob demanda e cache em Redis, e o consumo de memória de uma aplicação de 200 MB para 15 MB por requisição. Integrei os sites a outros times do grupo via APIs, estruturei o desenvolvimento com IA (agentes, skills e code review com IA) e treinei o time em GitHub Copilot e Datadog.",
+				"en": "After Empiricus moved to BTG Pactual, I kept working on the group's 5 websites and expanded my scope to observability and performance. I raised uptime across the 5 websites from 99.2% to 99.9% with application and database dashboards, slow query monitoring, Redis hit rate, p50/p95/p99 latency and alerts. I cut response times with query optimization, lazy loading and Redis caching, and reduced an application's memory use from 200 MB to 15 MB per request. I integrated the websites with other teams in the group through APIs, structured AI-assisted development (agents, skills and AI code review) and trained the team on GitHub Copilot and Datadog."
 			}
 		},
 		{
-			"period": { "pt": "[demo] Março 2017 - Dezembro 2019", "en": "[demo] March 2017 - December 2019" },
-			"role": { "pt": "[demo] Desenvolvedor Frontend", "en": "[demo] Frontend Developer" },
-			"company": "[demo] Empresa B",
+			"period": {
+				"pt": "Dezembro 2023 - Agosto 2025",
+				"en": "December 2023 - August 2025"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Sênior",
+				"en": "Senior Full Stack Developer"
+			},
+			"company": "Empiricus",
 			"description": {
-				"pt": "[demo] Criação de interfaces responsivas em Vue, componentes reutilizáveis e melhorias de performance.",
-				"en": "[demo] Responsive interfaces in Vue, reusable components and performance improvements."
+				"pt": "Assumi todos os portais do grupo e passei a atuar na arquitetura e na escolha de ferramentas de novos projetos. Liderei a refatoração dos portais, antes sem testes e sem padrão: desacoplei a regra de negócio do tema e defini pipelines de CI/CD no GitHub Actions. Converti código duplicado entre portais em plugins versionados via Composer, com rollback por versão: desenvolvi cerca de 7 e liderei tecnicamente o projeto, com cerca de 20 no total. Criei bibliotecas e ferramentas internas para os jornalistas, garanti entregas estáveis com as equipes de infraestrutura, segurança, SRE e DBA e mentorei 3 devs.",
+				"en": "I took over all of the group's portals and started working on the architecture and tooling choices for new projects. I led the refactoring of the portals, which had no tests and no standards: I decoupled business logic from the theme and set up CI/CD pipelines on GitHub Actions. I turned code duplicated across portals into versioned Composer plugins with per-version rollback: I built about 7 and led the project technically, with about 20 in total. I built internal libraries and tools for the newsroom, ensured stable releases with the infrastructure, security, SRE and DBA teams, and mentored 3 developers."
 			}
 		},
 		{
-			"period": { "pt": "[demo] Fevereiro 2015 - Fevereiro 2017", "en": "[demo] February 2015 - February 2017" },
-			"role": { "pt": "[demo] Desenvolvedor Web", "en": "[demo] Web Developer" },
-			"company": "[demo] Empresa C",
+			"period": {
+				"pt": "Fevereiro 2022 - Dezembro 2023",
+				"en": "February 2022 - December 2023"
+			},
+			"role": {
+				"pt": "Desenvolvedor Full Stack Pleno",
+				"en": "Mid-level Full Stack Developer"
+			},
+			"company": "Seu Dinheiro",
 			"description": {
-				"pt": "[demo] Sites institucionais e sistemas em PHP, do levantamento de requisitos à publicação.",
-				"en": "[demo] Institutional websites and PHP systems, from requirements to deployment."
+				"pt": "Desenvolvi as demandas do portal Seu Dinheiro, com foco em performance, SEO e escalabilidade. Implementei com o time um pipeline de QA com padronização de código, lint e teste humano de cada feature, e capacitei o time em versionamento e fluxo colaborativo, o que removeu o gargalo e permitiu que vários devs testassem features ao mesmo tempo.",
+				"en": "I delivered features for the Seu Dinheiro portal, focused on performance, SEO and scalability. With the team, I set up a QA pipeline with code standards, linting and human testing of every feature, and trained the team on version control and collaborative workflow, which removed the bottleneck and let several developers test features at the same time."
+			}
+		},
+		{
+			"period": {
+				"pt": "Dezembro 2018 - Fevereiro 2022",
+				"en": "December 2018 - February 2022"
+			},
+			"role": {
+				"pt": "Gerente de TI",
+				"en": "IT Manager"
+			},
+			"company": "Ilustraviz",
+			"description": {
+				"pt": "Empresa com time de 20 pessoas e produto voltado ao exterior. Desenvolvi melhorias no produto e automações para o time interno, estruturei a infraestrutura interna de renderização e configurei o ambiente remoto do time na AWS. Stack: PHP, Vue 2, MySQL, C#, Unity, Electron e AWS.",
+				"en": "A 20-person company with a product for international clients. I built product improvements and automation for the internal team, set up the internal rendering infrastructure and configured the team's remote environment on AWS. Stack: PHP, Vue 2, MySQL, C#, Unity, Electron and AWS."
+			}
+		},
+		{
+			"period": {
+				"pt": "Janeiro 2018 - Dezembro 2020",
+				"en": "January 2018 - December 2020"
+			},
+			"role": {
+				"pt": "Desenvolvedor Freelancer",
+				"en": "Freelance Developer"
+			},
+			"company": "Prismacode",
+			"description": {
+				"pt": "Landing pages e integrações de APIs e serviços sob demanda, com HTML, CSS e JavaScript.",
+				"en": "Landing pages and on-demand API and service integrations, with HTML, CSS and JavaScript."
 			}
 		}
 	]

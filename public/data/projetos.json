@@ -4,10 +4,86 @@
 		"en": "Projects"
 	},
 	"intro": {
-		"pt": "[demo] Uma seleção de projetos pessoais e profissionais, de aplicativos desktop a produtos web completos.",
-		"en": "[demo] A selection of personal and professional projects, from desktop apps to complete web products."
+		"pt": "Projetos em produção nos portais em que trabalho e projetos pessoais, do controle financeiro self-hosted integrado a IA a apps desktop.",
+		"en": "Projects in production on the portals I work on, plus personal projects, from a self-hosted personal finance app integrated with AI to desktop apps."
 	},
 	"items": [
+		{
+			"id": "apuracao-eleicoes-2026",
+			"title": {
+				"pt": "Apuração Eleições 2026",
+				"en": "2026 Election Results"
+			},
+			"description": {
+				"pt": "Apuração em tempo real das Eleições 2026 no Money Times, do backend ao frontend, com dados do TSE, filtro por cargo e visualização em lista ou mapa.",
+				"en": "Real-time results of Brazil's 2026 elections on Money Times, built from back end to front end, with official TSE data, filtering by office and list or map views."
+			},
+			"tags": [
+				"Tempo real",
+				"TSE",
+				"Mapa"
+			],
+			"url": "https://www.moneytimes.com.br/apuracao-eleicoes-2026/"
+		},
+		{
+			"id": "radar-das-eleicoes",
+			"title": {
+				"pt": "Radar das Eleições",
+				"en": "Election Radar"
+			},
+			"description": {
+				"pt": "Agregador de pesquisas eleitorais que reúne 9 institutos e calcula a média das últimas 5 pesquisas de cada candidato, mostrando a evolução ao longo do tempo.",
+				"en": "Election poll aggregator that combines 9 polling firms and averages each candidate's last 5 polls, showing how they change over time."
+			},
+			"tags": [
+				"Pesquisas",
+				"Gráficos",
+				"Dados"
+			],
+			"url": "https://www.moneytimes.com.br/radar-das-eleicoes/"
+		},
+		{
+			"id": "cotacoes-money-times",
+			"title": {
+				"pt": "Cotações Money Times",
+				"en": "Money Times Quotes"
+			},
+			"description": {
+				"pt": "Central de cotações com ações, FIIs, BDRs, criptomoedas, moedas, índices e ETFs, além das maiores altas e baixas do Ibovespa.",
+				"en": "Market quotes hub covering stocks, REITs, BDRs, crypto, currencies, indices and ETFs, plus the Ibovespa's top gainers and losers."
+			},
+			"tags": [
+				"Tempo real",
+				"Mercado financeiro"
+			],
+			"url": "https://www.moneytimes.com.br/cotacoes/"
+		},
+		{
+			"id": "financas-pessoais",
+			"title": {
+				"pt": "Finanças Pessoais",
+				"en": "Personal Finance"
+			},
+			"description": {
+				"pt": "Controle financeiro da família, self-hosted: renda, gastos recorrentes e parcelados, carteira de investimentos e projeções. API REST documentada e servidor MCP com 72 ferramentas para consultar e lançar dados conversando com a IA. Arquitetura em módulos plugáveis, 13 ADRs, testes e CI/CD, com deploy automático em Docker e backup diário.",
+				"en": "Self-hosted family finance app: income, recurring and installment expenses, investment portfolio and projections. Documented REST API and an MCP server with 72 tools to query and record data by talking to AI. Pluggable module architecture, 13 ADRs, tests and CI/CD, with automatic Docker deployment and daily backups."
+			},
+			"image": {
+				"src": "images/financas-dashboard.jpg",
+				"alt": {
+					"pt": "Dashboard do Finanças Pessoais com saldo do mês, gastos por categoria e gráfico de evolução, com os valores ocultos",
+					"en": "Personal Finance dashboard with the month's balance, spending by category and a trend chart, with amounts hidden"
+				}
+			},
+			"tags": [
+				"Laravel 12",
+				"Vue 3",
+				"PostgreSQL",
+				"MCP",
+				"Docker"
+			],
+			"url": "https://github.com/GustavoPix/FinancasPessoais"
+		},
 		{
 			"id": "memocalc",
 			"title": {
@@ -15,62 +91,21 @@
 				"en": "Memocalc"
 			},
 			"description": {
-				"pt": "Memocalc é uma calculadora que utiliza variáveis, permitindo que você crie uma expressão matemática e use o resultado em outras expressões.",
-				"en": "Memocalc is a calculator that uses variables, allowing you to create a mathematical expression and use the result in other expressions."
+				"pt": "Calculadora de linha: uma fórmula por linha, com o resultado guardado em variável e reutilizado nas linhas seguintes.",
+				"en": "Line calculator: one formula per line, with each result stored in a variable and reused in the following lines."
 			},
 			"tags": [
 				"Vue",
 				"Electron"
 			],
-			"url": "https://github.com/GustavoPix/memo_calculator"
-		},
-		{
-			"id": "demo-1",
-			"title": {
-				"pt": "[demo] Nome do projeto",
-				"en": "[demo] Project name"
-			},
-			"description": {
-				"pt": "[demo] Plataforma web com painel administrativo e API própria.",
-				"en": "[demo] Web platform with an admin dashboard and its own API."
-			},
-			"tags": [
-				"Vue",
-				"Node"
-			],
-			"url": "https://github.com/GustavoPix"
-		},
-		{
-			"id": "demo-2",
-			"title": {
-				"pt": "[demo] Nome do projeto",
-				"en": "[demo] Project name"
-			},
-			"description": {
-				"pt": "[demo] Bot de automação integrado a serviços de mensagem.",
-				"en": "[demo] Automation bot integrated with messaging services."
-			},
-			"tags": [
-				"Node",
-				"API"
-			],
-			"url": "https://github.com/GustavoPix"
-		},
-		{
-			"id": "demo-3",
-			"title": {
-				"pt": "[demo] Nome do projeto",
-				"en": "[demo] Project name"
-			},
-			"description": {
-				"pt": "[demo] Site institucional rápido, responsivo e fácil de editar.",
-				"en": "[demo] Fast, responsive and easy to edit institutional website."
-			},
-			"tags": [
-				"PHP",
-				"CSS"
-			],
-			"url": "https://github.com/GustavoPix"
+			"url": "https://github.com/GustavoPix/memo_calculator",
+			"image": {
+				"src": "images/mem01.png",
+				"alt": {
+					"pt": "Tela do Memocalc com expressões em linhas e resultados em variáveis",
+					"en": "Memocalc screen with line expressions and results stored in variables"
+				}
+			}
 		}
 	]
 }

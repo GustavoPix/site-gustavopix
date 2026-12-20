@@ -7,47 +7,80 @@
 		{
 			"title": {
 				"pt": "Linguagens",
-				"en": "[demo] Languages"
+				"en": "Languages"
 			},
 			"items": [
 				"PHP",
 				"JavaScript",
 				"HTML",
 				"CSS",
-				"Vue"
+				"SQL"
 			]
 		},
 		{
 			"title": {
 				"pt": "Frontend",
-				"en": "[demo] Frontend"
+				"en": "Frontend"
 			},
 			"items": [
-				"Vue",
+				"Vue 3",
+				"Vue 2",
 				"Sass",
-				"Vite"
+				"Vite",
+				"Electron"
 			]
 		},
 		{
 			"title": {
-				"pt": "Backend",
-				"en": "[demo] Backend"
+				"pt": "Backend e CMS",
+				"en": "Backend and CMS"
 			},
 			"items": [
-				"Node",
-				"PHP",
-				"REST APIs"
+				"WordPress",
+				"Laravel",
+				"Composer",
+				"REST APIs",
+				"MCP"
 			]
 		},
 		{
 			"title": {
-				"pt": "Desktop e ferramentas",
-				"en": "[demo] Desktop and tools"
+				"pt": "Dados e cache",
+				"en": "Data and caching"
 			},
 			"items": [
-				"Electron",
-				"Git",
-				"GitHub"
+				"MySQL",
+				"PostgreSQL",
+				"Redis",
+				"Object Cache Pro",
+				"Amazon CloudFront"
+			]
+		},
+		{
+			"title": {
+				"pt": "DevOps e observabilidade",
+				"en": "DevOps and observability"
+			},
+			"items": [
+				"AWS",
+				"Docker",
+				"GitHub Actions",
+				"CI/CD",
+				"Datadog",
+				"Git"
+			]
+		},
+		{
+			"title": {
+				"pt": "IA aplicada",
+				"en": "Applied AI"
+			},
+			"items": [
+				"GitHub Copilot",
+				"Agentes de IA",
+				"Skills",
+				"Code review com IA",
+				"Prompt Engineering"
 			]
 		}
 	]
