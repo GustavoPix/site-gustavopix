@@ -34,8 +34,8 @@
 						</Chip>
 					</ul>
 					<div class="projetos__action">
-						<PillButton :href="item.url" size="sm" :new-tab-label="t(ui.newTab)">
-							{{ t(ui.visit) }}
+						<PillButton :href="projectHref(item.id)" size="sm">
+							{{ t(ui.details) }}
 						</PillButton>
 					</div>
 				</Card>
@@ -47,6 +47,7 @@
 <script setup>
 import { useLang } from '@/composables/useLang.js'
 import { useStackReveal } from '@/composables/useReveal.js'
+import { projectHref } from '@/composables/useRoute.js'
 import SectionLabel from '@/components/ui/SectionLabel.vue'
 import Card from '@/components/ui/Card.vue'
 import Chip from '@/components/ui/Chip.vue'
@@ -81,7 +82,10 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 		grid-template-columns: repeat(4, minmax(0, 1fr));
 	}
 
+	// O card inteiro é clicável: o link do botão cobre o card com um ::after
 	&__card {
+		position: relative;
+		cursor: pointer;
 		gap: calc(var(--space-5) + var(--space-2));
 	}
 
@@ -124,6 +128,13 @@ const { root, revealed, setCard, cardStyle } = useStackReveal()
 	&__action {
 		margin-block-start: auto;
 		padding-block-start: var(--space-5);
+
+		:deep(a)::after {
+			content: '';
+			position: absolute;
+			inset: 0;
+			border-radius: var(--radius-card);
+		}
 	}
 }
 </style>

@@ -2,8 +2,8 @@
 	"meta": {
 		"title": "Gustavo Carvalho",
 		"description": {
-			"pt": "Portfólio de Gustavo Carvalho, especialista em desenvolvimento full stack: PHP, WordPress, Vue, observabilidade, performance e IA aplicada ao desenvolvimento.",
-			"en": "Portfolio of Gustavo Carvalho, full stack development specialist: PHP, WordPress, Vue, observability, performance and AI applied to software development."
+			"pt": "Portfólio de Gustavo Carvalho, especialista em desenvolvimento full stack: performance, observabilidade, arquitetura e IA aplicada ao desenvolvimento.",
+			"en": "Portfolio of Gustavo Carvalho, full stack development specialist: performance, observability, architecture and AI applied to software development."
 		}
 	},
 	"nav": {
@@ -138,8 +138,8 @@
 			"en": "Full Stack Development Specialist"
 		},
 		"tagline": {
-			"pt": "Desenvolvo portais web de alto tráfego do back ao front, com foco em performance, observabilidade e código fácil de manter, e levo IA para o dia a dia do time.",
-			"en": "I build high-traffic web portals from back end to front end, focused on performance, observability and maintainable code, and bring AI into the team's daily work."
+			"pt": "Construo sistemas web de alto tráfego do back ao front: levei o uptime a 99,9%, cortei 92% do consumo de memória e trouxe IA para o fluxo de desenvolvimento do time.",
+			"en": "I build high-traffic web systems from back end to front end: I raised uptime to 99.9%, cut memory use by 92% and brought AI into the team's development workflow."
 		},
 		"meta": [
 			{
@@ -172,12 +172,12 @@
 			"en": "About"
 		},
 		"lead": {
-			"pt": "Sou especialista em desenvolvimento full stack, com 8 anos de experiência e foco em portais web de alto tráfego. Hoje atuo nos 5 sites do grupo Empiricus/BTG Pactual: Seu Dinheiro, Money Times, Empiricus, Market Makers e Empiricus Asset.",
-			"en": "I am a full stack development specialist with 8 years of experience, focused on high-traffic web portals. Today I work on the 5 websites of the Empiricus/BTG Pactual group: Seu Dinheiro, Money Times, Empiricus, Market Makers and Empiricus Asset."
+			"pt": "Sou especialista em desenvolvimento full stack, com 8 anos de experiência. Meu trabalho é deixar sistemas rápidos, estáveis e fáceis de evoluir, e fazer o time entregar melhor.",
+			"en": "I am a full stack development specialist with 8 years of experience. My job is to make systems fast, stable and easy to evolve, and to help the team deliver better."
 		},
 		"text": {
-			"pt": "Trabalho do back ao front, com foco em performance, observabilidade e em deixar o código fácil de manter e evoluir pelo time. Conduzo tecnicamente os projetos de um time de 5 pessoas e mentoro 3 devs. Meu escopo cresceu de desenvolvedor de demandas para a melhoria do time, da arquitetura e do pipeline de desenvolvimento, hoje com IA: agentes, skills, harness, code review e QA.",
-			"en": "I work from back end to front end, focused on performance, observability and keeping the code easy for the team to maintain and evolve. I lead the technical side of a 5-person team's projects and mentor 3 developers. My scope grew from delivering tasks to improving the team, the architecture and the development pipeline, now with AI: agents, skills, harness, code review and QA."
+			"pt": "Cuido de performance, observabilidade e arquitetura: reduzi o tempo médio de resposta de 800 ms para 250 ms, transformei código duplicado em ~20 plugins versionados com CI/CD e montei dashboards e alertas que pegam problemas antes do usuário. Conduzo tecnicamente os projetos de um time de 5 pessoas, mentoro 3 devs e estruturei o desenvolvimento com IA: agentes, skills, code review e QA.",
+			"en": "I take care of performance, observability and architecture: I cut average response time from 800 ms to 250 ms, turned duplicated code into ~20 versioned plugins with CI/CD, and built dashboards and alerts that catch problems before users do. I lead the technical side of a 5-person team's projects, mentor 3 developers and structured AI-assisted development: agents, skills, code review and QA."
 		},
 		"stats": [
 			{
@@ -281,6 +281,40 @@
 		"visit": {
 			"pt": "Visite",
 			"en": "Visit"
+		},
+		"details": {
+			"pt": "Ver projeto",
+			"en": "View project"
+		},
+		"back": {
+			"pt": "Voltar aos projetos",
+			"en": "Back to projects"
+		},
+		"project": {
+			"overview": {
+				"pt": "O que é",
+				"en": "What it is"
+			},
+			"features": {
+				"pt": "O que faz",
+				"en": "What it does"
+			},
+			"build": {
+				"pt": "Como foi feito",
+				"en": "How it was built"
+			},
+			"results": {
+				"pt": "Resultados",
+				"en": "Results"
+			},
+			"role": {
+				"pt": "Meu papel",
+				"en": "My role"
+			},
+			"period": {
+				"pt": "Período",
+				"en": "Period"
+			}
 		}
 	}
 }

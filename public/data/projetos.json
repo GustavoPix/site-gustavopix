@@ -4,60 +4,10 @@
 		"en": "Projects"
 	},
 	"intro": {
-		"pt": "Projetos em produção nos portais em que trabalho e projetos pessoais, do controle financeiro self-hosted integrado a IA a apps desktop.",
-		"en": "Projects in production on the portals I work on, plus personal projects, from a self-hosted personal finance app integrated with AI to desktop apps."
+		"pt": "Produtos que idealizei e desenvolvi do início ao fim, de páginas especiais para portais de alto tráfego a apps pessoais com IA.",
+		"en": "Products I conceived and built from start to finish, from special pages for high-traffic portals to personal apps with AI."
 	},
 	"items": [
-		{
-			"id": "apuracao-eleicoes-2026",
-			"title": {
-				"pt": "Apuração Eleições 2026",
-				"en": "2026 Election Results"
-			},
-			"description": {
-				"pt": "Apuração em tempo real das Eleições 2026 no Money Times, do backend ao frontend, com dados do TSE, filtro por cargo e visualização em lista ou mapa.",
-				"en": "Real-time results of Brazil's 2026 elections on Money Times, built from back end to front end, with official TSE data, filtering by office and list or map views."
-			},
-			"tags": [
-				"Tempo real",
-				"TSE",
-				"Mapa"
-			],
-			"url": "https://www.moneytimes.com.br/apuracao-eleicoes-2026/"
-		},
-		{
-			"id": "radar-das-eleicoes",
-			"title": {
-				"pt": "Radar das Eleições",
-				"en": "Election Radar"
-			},
-			"description": {
-				"pt": "Agregador de pesquisas eleitorais que reúne 9 institutos e calcula a média das últimas 5 pesquisas de cada candidato, mostrando a evolução ao longo do tempo.",
-				"en": "Election poll aggregator that combines 9 polling firms and averages each candidate's last 5 polls, showing how they change over time."
-			},
-			"tags": [
-				"Pesquisas",
-				"Gráficos",
-				"Dados"
-			],
-			"url": "https://www.moneytimes.com.br/radar-das-eleicoes/"
-		},
-		{
-			"id": "cotacoes-money-times",
-			"title": {
-				"pt": "Cotações Money Times",
-				"en": "Money Times Quotes"
-			},
-			"description": {
-				"pt": "Central de cotações com ações, FIIs, BDRs, criptomoedas, moedas, índices e ETFs, além das maiores altas e baixas do Ibovespa.",
-				"en": "Market quotes hub covering stocks, REITs, BDRs, crypto, currencies, indices and ETFs, plus the Ibovespa's top gainers and losers."
-			},
-			"tags": [
-				"Tempo real",
-				"Mercado financeiro"
-			],
-			"url": "https://www.moneytimes.com.br/cotacoes/"
-		},
 		{
 			"id": "financas-pessoais",
 			"title": {
@@ -82,7 +32,95 @@
 				"MCP",
 				"Docker"
 			],
-			"url": "https://github.com/GustavoPix/FinancasPessoais"
+			"url": "https://github.com/GustavoPix/FinancasPessoais",
+			"overview": {
+				"pt": "Aplicação de finanças da família que substituiu uma planilha. Roda self-hosted no meu computador e conversa com a IA: pelo servidor MCP, dá para consultar e lançar dados em linguagem natural.",
+				"en": "A family finance app that replaced a spreadsheet. It runs self-hosted on my computer and talks to AI: through the MCP server, data can be queried and recorded in plain language."
+			},
+			"features": [
+				{
+					"pt": "Dashboard do mês: ganhos, despesas, saldo, distribuição dos gastos e contas a vencer.",
+					"en": "Monthly dashboard: income, expenses, balance, spending breakdown and upcoming bills."
+				},
+				{
+					"pt": "Controle mensal de renda e gastos únicos, recorrentes e parcelados, com a divisão por membro da família.",
+					"en": "Monthly tracking of income and one-off, recurring and installment expenses, split by family member."
+				},
+				{
+					"pt": "Carteira de investimentos mês a mês, com alocação contra metas e sugestão de aporte.",
+					"en": "Month-by-month investment portfolio, with allocation against targets and a contribution suggestion."
+				},
+				{
+					"pt": "Gráficos de evolução anual com projeção, e controles de vale-refeição e de transporte.",
+					"en": "Yearly trend charts with projections, plus meal voucher and ride budget tracking."
+				},
+				{
+					"pt": "Servidor MCP com 72 ferramentas e API REST documentada e testável.",
+					"en": "MCP server with 72 tools and a documented, testable REST API."
+				}
+			],
+			"build": [
+				{
+					"pt": "Laravel 12 e Vue 3 com PrimeVue, PostgreSQL 17 e Docker; regra de negócio só nos services, usados pela API e pelo MCP.",
+					"en": "Laravel 12 and Vue 3 with PrimeVue, PostgreSQL 17 and Docker; business rules live only in services shared by the API and the MCP server."
+				},
+				{
+					"pt": "Módulos plugáveis: rotas, telas e ferramentas MCP de cada módulo são carregadas sozinhas, sem editar arquivos centrais.",
+					"en": "Pluggable modules: each module's routes, screens and MCP tools load automatically, without editing central files."
+				},
+				{
+					"pt": "13 ADRs, PHPUnit e Vitest, Larastan e um verificador próprio de regras de código, com CI no GitHub Actions.",
+					"en": "13 ADRs, PHPUnit and Vitest, Larastan and a custom code rule checker, with CI on GitHub Actions."
+				},
+				{
+					"pt": "Deploy automático quando a main muda, com healthcheck, backup antes de cada atualização e backup diário.",
+					"en": "Automatic deployment when main changes, with a healthcheck, a backup before each update and a daily backup."
+				},
+				{
+					"pt": "Desenvolvido com agentes e skills de IA especializados (Laravel, Vue, banco, QA de telas e documentação).",
+					"en": "Built with specialized AI agents and skills (Laravel, Vue, database, screen QA and documentation)."
+				}
+			],
+			"role": {
+				"pt": "Projeto pessoal: idealização, arquitetura, desenvolvimento e operação.",
+				"en": "Personal project: ideation, architecture, development and operations."
+			},
+			"period": {
+				"pt": "2026",
+				"en": "2026"
+			},
+			"gallery": [
+				{
+					"src": "images/financas-dashboard.jpg",
+					"alt": {
+						"pt": "Dashboard do Finanças Pessoais com saldo do mês, gastos por categoria e gráfico de evolução, com os valores ocultos",
+						"en": "Personal Finance dashboard with the month's balance, spending by category and a trend chart, with amounts hidden"
+					}
+				},
+				{
+					"src": "images/financas-graficos.jpg",
+					"alt": {
+						"pt": "Tela de gráficos com a evolução anual das despesas por tipo, com valores ocultos",
+						"en": "Charts screen with yearly expense trends by type, with amounts hidden"
+					}
+				},
+				{
+					"src": "images/financas-investimentos.jpg",
+					"alt": {
+						"pt": "Carteira de investimentos por categoria e sugestão de aporte, com valores ocultos",
+						"en": "Investment portfolio by category and contribution suggestion, with amounts hidden"
+					}
+				}
+			],
+			"links": [
+				{
+					"label": {
+						"pt": "Ver no GitHub",
+						"en": "View on GitHub"
+					},
+					"url": "https://github.com/GustavoPix/FinancasPessoais"
+				}
+			]
 		},
 		{
 			"id": "memocalc",
@@ -95,8 +133,10 @@
 				"en": "Line calculator: one formula per line, with each result stored in a variable and reused in the following lines."
 			},
 			"tags": [
+				"Electron",
 				"Vue",
-				"Electron"
+				"Vite",
+				"TypeScript"
 			],
 			"url": "https://github.com/GustavoPix/memo_calculator",
 			"image": {
@@ -105,7 +145,353 @@
 					"pt": "Tela do Memocalc com expressões em linhas e resultados em variáveis",
 					"en": "Memocalc screen with line expressions and results stored in variables"
 				}
-			}
+			},
+			"overview": {
+				"pt": "Memocalc é uma calculadora que usa variáveis: você escreve uma expressão por linha, o resultado fica guardado e pode ser usado nas linhas seguintes, sem perder os cálculos anteriores.",
+				"en": "Memocalc is a calculator that uses variables: you write one expression per line, the result is stored and can be used in the following lines, without losing previous calculations."
+			},
+			"features": [
+				{
+					"pt": "Resultados em tempo real enquanto você digita, de expressões simples a complexas.",
+					"en": "Real-time results as you type, from simple to complex expressions."
+				},
+				{
+					"pt": "Resultados guardados em variáveis e reutilizados em outras expressões.",
+					"en": "Results stored in variables and reused in other expressions."
+				},
+				{
+					"pt": "Atalhos de teclado para copiar o resultado para uma nova linha, limpar uma linha ou reiniciar o cálculo.",
+					"en": "Keyboard shortcuts to copy a result to a new line, clear a line or reset the calculation."
+				},
+				{
+					"pt": "Versões para Windows e Linux.",
+					"en": "Windows and Linux builds."
+				}
+			],
+			"build": [
+				{
+					"pt": "App desktop em Electron com Vue e Vite, escrito em TypeScript.",
+					"en": "Desktop app built with Electron, Vue and Vite, written in TypeScript."
+				},
+				{
+					"pt": "Instaladores gerados com electron-builder e publicados nas releases do GitHub.",
+					"en": "Installers built with electron-builder and published on GitHub releases."
+				}
+			],
+			"role": {
+				"pt": "Projeto pessoal: idealização, desenvolvimento e publicação.",
+				"en": "Personal project: ideation, development and release."
+			},
+			"period": {
+				"pt": "2024 - 2025",
+				"en": "2024 - 2025"
+			},
+			"gallery": [
+				{
+					"src": "images/mem01.png",
+					"alt": {
+						"pt": "Memocalc com expressões em linhas e resultados",
+						"en": "Memocalc with line expressions and results"
+					}
+				},
+				{
+					"src": "images/mem02.png",
+					"alt": {
+						"pt": "Resultados exibidos em tempo real",
+						"en": "Results shown in real time"
+					}
+				},
+				{
+					"src": "images/mem03.png",
+					"alt": {
+						"pt": "Resultados guardados em variáveis",
+						"en": "Results stored in variables"
+					}
+				},
+				{
+					"src": "images/mem04.png",
+					"alt": {
+						"pt": "Atalhos para copiar, limpar e reiniciar",
+						"en": "Shortcuts to copy, clear and reset"
+					}
+				}
+			],
+			"links": [
+				{
+					"label": {
+						"pt": "Baixar para Windows",
+						"en": "Download for Windows"
+					},
+					"url": "https://github.com/GustavoPix/memo_calculator/releases/download/v1.0.0/Memo-calc-Windows-1-0-0.exe"
+				},
+				{
+					"label": {
+						"pt": "Baixar para Linux",
+						"en": "Download for Linux"
+					},
+					"url": "https://github.com/GustavoPix/memo_calculator/releases/download/v1.0.0/Memo-calc-Linux-1-0-0.AppImage"
+				},
+				{
+					"label": {
+						"pt": "Ver no GitHub",
+						"en": "View on GitHub"
+					},
+					"url": "https://github.com/GustavoPix/memo_calculator"
+				}
+			]
+		},
+		{
+			"id": "apuracao-eleicoes-2026",
+			"title": {
+				"pt": "Apuração Eleições 2026",
+				"en": "2026 Election Results"
+			},
+			"description": {
+				"pt": "Apuração em tempo real das Eleições 2026, com dados oficiais do TSE, 1º e 2º turno, filtro por cargo e resultados por estado.",
+				"en": "Real-time results of Brazil's 2026 elections with official TSE data, both rounds, filtering by office and results by state."
+			},
+			"tags": [
+				"Tempo real",
+				"TSE",
+				"PHP",
+				"JavaScript"
+			],
+			"url": "https://www.moneytimes.com.br/apuracao-eleicoes-2026/",
+			"overview": {
+				"pt": "Página especial de apuração das Eleições 2026, publicada no Money Times, que mostra a contagem dos votos minuto a minuto, lado a lado com a cobertura jornalística ao vivo.",
+				"en": "A special election results page for Brazil's 2026 elections, published on Money Times, showing the vote count minute by minute next to the live news coverage."
+			},
+			"features": [
+				{
+					"pt": "Percentual de urnas apuradas, votos contabilizados e horário da última atualização, com recarga automática.",
+					"en": "Share of ballot boxes counted, total votes and time of the last update, with automatic refresh."
+				},
+				{
+					"pt": "Ranking dos candidatos com foto, partido, número, votos e percentual, e selo de quem vai ao 2º turno.",
+					"en": "Candidate ranking with photo, party, number, votes and percentage, plus a badge for who goes to the runoff."
+				},
+				{
+					"pt": "Filtro por cargo e busca de candidato.",
+					"en": "Filter by office and candidate search."
+				},
+				{
+					"pt": "Resultados por estado, com busca por nome ou sigla.",
+					"en": "Results by state, with search by name or abbreviation."
+				},
+				{
+					"pt": "Válidos, brancos, nulos e abstenções, e páginas separadas para o 1º e o 2º turno.",
+					"en": "Valid, blank and null votes and abstentions, with separate pages for each round."
+				}
+			],
+			"build": [
+				{
+					"pt": "Integração com os dados oficiais do TSE no backend, entregues prontos para o front.",
+					"en": "Integration with official TSE data on the back end, delivered ready for the front end."
+				},
+				{
+					"pt": "Cache em Redis e na CDN para aguentar picos de acesso na noite da eleição.",
+					"en": "Redis and CDN caching to handle traffic peaks on election night."
+				},
+				{
+					"pt": "Front leve, que atualiza só os números a cada ciclo, sem recarregar a página.",
+					"en": "Lightweight front end that updates only the numbers each cycle, without reloading the page."
+				}
+			],
+			"role": {
+				"pt": "Idealização e desenvolvimento, do início ao fim: backend, frontend e publicação.",
+				"en": "Ideation and development from start to finish: back end, front end and release."
+			},
+			"period": {
+				"pt": "2026",
+				"en": "2026"
+			},
+			"image": {
+				"src": "images/eleicoes-apuracao.jpg",
+				"alt": {
+					"pt": "Página de apuração com urnas apuradas, ranking de candidatos e cobertura ao vivo",
+					"en": "Results page with ballot boxes counted, candidate ranking and live coverage"
+				}
+			},
+			"gallery": [
+				{
+					"src": "images/eleicoes-apuracao.jpg",
+					"alt": {
+						"pt": "Página de apuração com urnas apuradas, ranking de candidatos e cobertura ao vivo",
+						"en": "Results page with ballot boxes counted, candidate ranking and live coverage"
+					}
+				}
+			],
+			"links": [
+				{
+					"label": {
+						"pt": "Ver página",
+						"en": "Open page"
+					},
+					"url": "https://www.moneytimes.com.br/apuracao-eleicoes-2026/"
+				}
+			]
+		},
+		{
+			"id": "radar-das-eleicoes",
+			"title": {
+				"pt": "Radar das Eleições",
+				"en": "Election Radar"
+			},
+			"description": {
+				"pt": "Agregador de pesquisas eleitorais que reúne 9 institutos e mostra a evolução da média de cada candidato ao longo do tempo.",
+				"en": "Election poll aggregator that combines 9 polling firms and shows how each candidate's average changes over time."
+			},
+			"tags": [
+				"Dados",
+				"Gráficos",
+				"PHP",
+				"JavaScript"
+			],
+			"url": "https://www.moneytimes.com.br/radar-das-eleicoes/",
+			"overview": {
+				"pt": "Página do Money Times que consolida as principais pesquisas de intenção de voto do país em um só gráfico, para o leitor ver a tendência em vez de uma pesquisa isolada.",
+				"en": "A Money Times page that consolidates the country's main voting intention polls into a single chart, so readers see the trend instead of one isolated poll."
+			},
+			"features": [
+				{
+					"pt": "Média de cada candidato calculada com os 5 levantamentos mais recentes, independente do intervalo de divulgação.",
+					"en": "Each candidate's average calculated from the 5 most recent polls, regardless of release dates."
+				},
+				{
+					"pt": "Pesquisas de 9 institutos, com a lista de fontes e a metodologia na página.",
+					"en": "Polls from 9 firms, with the source list and methodology on the page."
+				},
+				{
+					"pt": "Cenários de 1º turno e de cada confronto de 2º turno, em abas.",
+					"en": "First-round and head-to-head runoff scenarios, in tabs."
+				},
+				{
+					"pt": "Gráfico de evolução no tempo com marcação do 1º turno, e cards dos candidatos com o percentual atual.",
+					"en": "Trend chart over time with the first round marked, and candidate cards with the current percentage."
+				}
+			],
+			"build": [
+				{
+					"pt": "Base de pesquisas atualizada conforme cada instituto divulga, com o cálculo da média no backend.",
+					"en": "Poll database updated as each firm releases results, with the average calculated on the back end."
+				},
+				{
+					"pt": "Gráfico interativo no front, com rolagem no período e legenda por candidato.",
+					"en": "Interactive chart on the front end, with period scrolling and a legend per candidate."
+				}
+			],
+			"role": {
+				"pt": "Idealização e desenvolvimento, do início ao fim: backend, frontend e publicação.",
+				"en": "Ideation and development from start to finish: back end, front end and release."
+			},
+			"period": {
+				"pt": "2026",
+				"en": "2026"
+			},
+			"image": {
+				"src": "images/eleicoes-radar.jpg",
+				"alt": {
+					"pt": "Gráfico do Radar das Eleições com a evolução das pesquisas por candidato",
+					"en": "Election Radar chart with each candidate's poll trend"
+				}
+			},
+			"gallery": [
+				{
+					"src": "images/eleicoes-radar.jpg",
+					"alt": {
+						"pt": "Gráfico do Radar das Eleições com a evolução das pesquisas por candidato",
+						"en": "Election Radar chart with each candidate's poll trend"
+					}
+				}
+			],
+			"links": [
+				{
+					"label": {
+						"pt": "Ver página",
+						"en": "Open page"
+					},
+					"url": "https://www.moneytimes.com.br/radar-das-eleicoes/"
+				}
+			]
+		},
+		{
+			"id": "cotacoes-money-times",
+			"title": {
+				"pt": "Cotações Money Times",
+				"en": "Money Times Quotes"
+			},
+			"description": {
+				"pt": "Central de cotações com ações, FIIs, BDRs, criptomoedas, moedas, índices e ETFs, além das maiores altas e baixas do Ibovespa.",
+				"en": "Market quotes hub covering stocks, REITs, BDRs, crypto, currencies, indices and ETFs, plus the Ibovespa's top gainers and losers."
+			},
+			"tags": [
+				"Mercado financeiro",
+				"Tempo real",
+				"PHP",
+				"JavaScript"
+			],
+			"url": "https://www.moneytimes.com.br/cotacoes/",
+			"overview": {
+				"pt": "Central de cotações do Money Times: um ponto único para o leitor acompanhar o mercado e chegar às notícias de cada ativo.",
+				"en": "Money Times' market quotes hub: a single place for readers to follow the market and reach the news for each asset."
+			},
+			"features": [
+				{
+					"pt": "Abas por classe de ativo: ações, FIIs, BDRs, criptomoedas, ações americanas, moedas, futuros, ADRs, títulos, índices e ETFs.",
+					"en": "Tabs per asset class: stocks, REITs, BDRs, crypto, US stocks, currencies, futures, ADRs, bonds, indices and ETFs."
+				},
+				{
+					"pt": "Gráfico intradiário do Ibovespa e ranking das maiores altas e baixas do índice.",
+					"en": "Intraday Ibovespa chart and ranking of the index's top gainers and losers."
+				},
+				{
+					"pt": "Busca de cotação por ticker ou nome em cada classe.",
+					"en": "Quote search by ticker or name in each class."
+				},
+				{
+					"pt": "Notícias relacionadas a cada classe de ativo ao lado das cotações.",
+					"en": "News for each asset class next to the quotes."
+				}
+			],
+			"build": [
+				{
+					"pt": "Integração com o provedor de cotações no backend, com cache para servir muitos leitores ao mesmo tempo.",
+					"en": "Integration with the market data provider on the back end, with caching to serve many readers at once."
+				},
+				{
+					"pt": "Componentes reaproveitados entre as classes de ativo, para incluir uma nova aba sem reescrever a página.",
+					"en": "Components reused across asset classes, so a new tab can be added without rewriting the page."
+				}
+			],
+			"role": {
+				"pt": "Idealização e desenvolvimento, do início ao fim: backend, frontend e publicação.",
+				"en": "Ideation and development from start to finish: back end, front end and release."
+			},
+			"image": {
+				"src": "images/cotacoes.jpg",
+				"alt": {
+					"pt": "Central de cotações com o Ibovespa e as maiores altas e baixas",
+					"en": "Quotes hub with the Ibovespa and its top gainers and losers"
+				}
+			},
+			"gallery": [
+				{
+					"src": "images/cotacoes.jpg",
+					"alt": {
+						"pt": "Central de cotações com o Ibovespa e as maiores altas e baixas",
+						"en": "Quotes hub with the Ibovespa and its top gainers and losers"
+					}
+				}
+			],
+			"links": [
+				{
+					"label": {
+						"pt": "Ver página",
+						"en": "Open page"
+					},
+					"url": "https://www.moneytimes.com.br/cotacoes/"
+				}
+			]
 		}
 	]
 }
