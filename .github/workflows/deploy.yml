@@ -1,4 +1,4 @@
-name: Deploy para GitHub Pages
+name: 💥PROD 💥
 
 # Disparo manual: Actions > "Deploy para GitHub Pages" > Run workflow
 on:
