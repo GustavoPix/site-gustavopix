@@ -76,7 +76,10 @@
 				"en": "Applied AI"
 			},
 			"items": [
+				"Claude Code",
 				"GitHub Copilot",
+				"OpenAI API (GPT)",
+				"Gemini API",
 				"Agentes de IA",
 				"Skills",
 				"Code review com IA",
