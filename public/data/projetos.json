@@ -32,7 +32,6 @@
 				"MCP",
 				"Docker"
 			],
-			"url": "https://github.com/GustavoPix/FinancasPessoais",
 			"overview": {
 				"pt": "Aplicação de finanças da família que substituiu uma planilha. Roda self-hosted no meu computador e conversa com a IA: pelo servidor MCP, dá para consultar e lançar dados em linguagem natural.",
 				"en": "A family finance app that replaced a spreadsheet. It runs self-hosted on my computer and talks to AI: through the MCP server, data can be queried and recorded in plain language."
@@ -112,15 +111,7 @@
 					}
 				}
 			],
-			"links": [
-				{
-					"label": {
-						"pt": "Ver no GitHub",
-						"en": "View on GitHub"
-					},
-					"url": "https://github.com/GustavoPix/FinancasPessoais"
-				}
-			]
+			"links": []
 		},
 		{
 			"id": "memocalc",

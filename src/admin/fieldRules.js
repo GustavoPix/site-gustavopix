@@ -18,7 +18,8 @@ const SELECTS = {
 }
 
 const GENERATED_IDS = new Set(['projetos.items[].id'])
-const REQUIRED = new Set(['projetos.items[].url', 'site.contatos.items[].url'])
+// projetos.items[].url é opcional: projeto privado não tem link externo
+const REQUIRED = new Set(['site.contatos.items[].url'])
 const MULTILINE = new Set(['site.hero.name'])
 
 const LABELS = {
